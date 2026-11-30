@@ -13,6 +13,6 @@
 ## 🚀 Install
 
 ```bash
-git clone https://github.com/<your-username>/LuxurFM.git
+git clone https://github.com/ReDDoS-GH0ST/LuxurFM.git
 cd LuxurFM
 pip install -r requirements.txt
