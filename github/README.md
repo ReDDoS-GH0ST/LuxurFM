@@ -1,18 +1,81 @@
-# 🗂️ LuxurFM
+📌 **LuxurFM** — это кроссплатформенный TUI-файловый менеджер нового поколения с встроенным редактором, терминалом и документацией. Написан на Python с использованием библиотек **textual**, **rich** и **termcolor** для комфортной работы прямо в терминале.
 
-> Advanced TUI file manager with editor, terminal and documentation
+<hr>
 
-## ✨ Features
+⚠️ <strong>ВНИМАНИЕ!!!</strong> Программа работает с файловой системой — <b>удаление и сохранение необратимы</b>. Перед использованием на реальных дисках протестируйте в безопасной папке. <u>Автор не несёт ответственности за потерю данных!</u>
 
-- 🗂️ **File manager** — tree of disks, files & dirs table, metadata, preview
-- 📝 **Editor** — syntax highlighting, save / save-as, create new files
-- 💻 **Terminal** — built-in shell, `cd` syncs with the file manager
-- 📖 **Documentation** — in-app help with hotkeys
-- 🎨 **Rich UI** — layered panels, custom CSS, emoji icons
+<hr>
 
-## 🚀 Install
+<p>💎 Возможности LuxurFM:</p>
+<ul>
+  <li>Кроссплатформенность (Windows и Linux)</li>
+  <li>Навигация по дискам и папкам через дерево и таблицу</li>
+  <li>Метаданные файлов (размер, дата, тип, права) и превью содержимого</li>
+  <li>Встроенный редактор с подсветкой синтаксиса и сохранением файлов</li>
+  <li>Встроенный терминал с синхронизацией текущей папки с файловым менеджером</li>
+  <li>Встроенная документация с горячими клавишами</li>
+  <li>Горячие клавиши для мгновенного переключения панелей</li>
+  <li>Выход из программы сочетанием <code>Ctrl+Q</code></li>
+</ul>
 
-```bash
-git clone https://github.com/ReDDoS-GH0ST/LuxurFM.git
-cd LuxurFM
-pip install -r requirements.txt
+<hr>
+
+<p>📦 Требования:</p>
+<ul>
+  <li>Python 3.10 или выше</li>
+  <li>Библиотеки: textual, rich, termcolor</li>
+  <li>Терминал с поддержкой Unicode (Windows Terminal, GNOME Terminal, iTerm2 и т.п.)</li>
+</ul>
+
+<hr>
+
+<p>⚙️ Установка:</p>
+
+<p>Для Windows:</p>
+<ol>
+  <li>Скачайте репозиторий</li>
+  <li>Установите библиотеки: <code>pip install -r requirements.txt</code></li>
+  <li>Запустите программу: <code>python -m core.LuxurFM</code></li>
+  <li>Готово!</li>
+</ol>
+
+<p>Для Linux:</p>
+<ol>
+  <li>Откройте терминал</li>
+  <li>Введите команды:<br>
+    <code>git clone https://github.com/&lt;your-username&gt;/LuxurFM.git</code><br>
+    <code>cd LuxurFM</code></li>
+  <li>Установите библиотеки: <code>pip install -r requirements.txt</code></li>
+  <li>Запустите программу: <code>python -m core.LuxurFM</code></li>
+  <li>Готово!</li>
+</ol>
+
+<hr>
+
+<p>🛠 Использование:</p>
+
+<p>Горячие клавиши:</p>
+<ol>
+  <li><code>Ctrl+Q</code> — выход из программы</li>
+  <li><code>Ctrl+T</code> — открыть / закрыть терминал</li>
+  <li><code>Ctrl+E</code> — открыть / закрыть редактор</li>
+  <li><code>?</code> — открыть / закрыть документацию</li>
+  <li><code>Esc</code> — закрыть документацию</li>
+  <li><code>Enter</code> — открыть папку или файл</li>
+  <li><code>Backspace</code> — перейти в родительскую папку</li>
+  <li><code>Delete</code> — удалить выбранный объект</li>
+  <li><code>Ctrl+S</code> — сохранить файл (в редакторе)</li>
+  <li><code>↑</code> / <code>↓</code> — история команд (в терминале)</li>
+</ol>
+
+<p>Команды терминала:</p>
+<ol>
+  <li><code>cd &lt;path&gt;</code> — сменить папку (синхронизируется с файловым менеджером)</li>
+  <li><code>pwd</code> — показать текущую папку</li>
+  <li><code>clear</code> — очистить вывод</li>
+  <li><code>help</code> — открыть документацию</li>
+  <li><code>exit</code> / <code>quit</code> — закрыть терминал</li>
+  <li>Любая системная команда (<code>ls</code>, <code>dir</code>, <code>git status</code> и т.д.)</li>
+</ol>
+
+<h2>Спасибо за то, что используете LuxurFM! 🤝</h2>
