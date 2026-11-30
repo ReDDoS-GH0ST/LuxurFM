@@ -1,10 +1,6 @@
 # 🗂️ LuxurFM
 
-> Advanced TUI file manager with editor, terminal and documentation — built with [Textual](https://github.com/Textualize/textual).
-
-![Python](https://img.shields.io/badge/python-3.10%2B-blue)
-![Textual](https://img.shields.io/badge/textual-0.50%2B-purple)
-![License](https://img.shields.io/badge/license-MIT-green)
+> Advanced TUI file manager with editor, terminal and documentation
 
 ## ✨ Features
 
